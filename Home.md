@@ -2,7 +2,6 @@ Welcome to the RollerCoaster-Tycoon-Cheats wiki!
 
 | Cheat Name    | Guest Name    | Effect  |
 | ------------- |:-------------:| :-----|
-| Popping Balloons  | n/a |  |
 | Slower Go-Carts      | Mr.Bean | Enter Mr.Bean and you will have very slow go-carts. |
 | Portrait Painting Guest | Simon Foster | Name a guest Simon Foster and he will paint portraits. |
 | Guest with unlimited money | "BigBucks" | Name a guest "BigBucks" and he will never run out of money. |
