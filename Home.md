@@ -10,7 +10,8 @@ Welcome to the RollerCoaster-Tycoon-Cheats wiki!
 | R & D Super Enhancement | E=mc2 & E=mc3 | Wait for guest 1 to enter park Rename him E=mc2. Find guest 2 and rename E=mc3. After a little bit they will meet and start brainstroming then they will ask to join your enhancement team click YES after that they enhancement team will say the team is moving in bounds and leaps. The rides,food etc. will be done faster...Much faster. |
 | Rich Guy  | Richard Branson | He will make everybody rich. |
 | Pocket Picker  | Richard Tan | He will pocket pick people. |
-| "Wow!" thinking guest  | John Mace | He will pay twice the listed amount to ride the rides. |
+| Double Payment Guest  | John Mace | He will pay twice the listed amount to ride the rides. |
+| "Wow!" thinking guest  | John Wardley | He will think "wow!" |
 | Happy Guest  | Melanie Warn | Enter "Melanie Warn" as a guest name to make very happy guests. |
 | Wandering Photographers  | "Simon Foster" or "Chris Sawyer" | Simon or Chris will walk around the park taking pictures |
 | Speedy Go-Karts  | Damon Hill | He will make go-karts faster. |
